@@ -244,5 +244,5 @@ All testing described here was performed **only within an authorised, closed vir
 
 ## Author
 
-**Nabin Tiwari** — BSc (Hons) Cyber Security & Networking Technology, Texas College of Management & IT, Kathmandu
+**Nabin Tiwari** 
 🔗 [tiwarinabin.com.np](https://tiwarinabin.com.np) · [blog.tiwarinabin.com.np](https://blog.tiwarinabin.com.np) · [GitHub](https://github.com/tiwarinabin)
