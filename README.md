@@ -1,6 +1,5 @@
 # Comprehensive Penetration Testing & Security Assessment of a Simulated Enterprise Network
 
-**Course:** Ethical Hacking (EHG-235) — Texas College of Management & IT, Kathmandu (affiliated with Lincoln University College)
 **Author:** Nabin Tiwari
 **Environment:** Closed, isolated virtual lab (host-only network, `10.10.1.0/24`) — instructor-authorised targets only
 
